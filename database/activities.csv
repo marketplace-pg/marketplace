@@ -1,0 +1,140 @@
+﻿activity_id,category_id,activity_name,status,notes
+A01-C01-A01,A01-C01,Coffee cultivation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C01-A02,A01-C01,Cattle farming,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C01-A03,A01-C01,Seaweed farming,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C02-A01,A01-C02,Cocoa cultivation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C02-A02,A01-C02,Beekeeping and honey production,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C03-A01,A01-C03,Coconut farming,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C03-A02,A01-C03,Agricultural machinery hire,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C04-A01,A01-C04,Oil palm production,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C04-A02,A01-C04,Commercial logging,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C05-A01,A01-C05,Vegetable farming,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C05-A02,A01-C05,Sawmilling,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C06-A01,A01-C06,Fruit farming,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C06-A02,A01-C06,Timber exports,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C07-A01,A01-C07,Rice farming,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C07-A02,A01-C07,Coastal fishing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C08-A01,A01-C08,Poultry farming,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C08-A02,A01-C08,Tuna fishing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C09-A01,A01-C09,Pig farming,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+A01-C09-A02,A01-C09,Fish farming,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+B02-C01-A01,B02-C01,Gold mining,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+B02-C01-A02,B02-C01,Mine rehabilitation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+B02-C02-A01,B02-C02,Copper mining,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+B02-C03-A01,B02-C03,Mineral exploration,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+B02-C04-A01,B02-C04,Sand and gravel extraction,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+B02-C05-A01,B02-C05,Limestone quarrying,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+B02-C06-A01,B02-C06,Drilling services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+C03-C01-A01,C03-C01,Coffee processing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+C03-C01-A02,C03-C01,Concrete products manufacture,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+C03-C02-A01,C03-C02,Cocoa processing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+C03-C02-A02,C03-C02,Soap production,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+C03-C03-A01,C03-C03,Fish processing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+C03-C03-A02,C03-C03,Packaging manufacture,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+C03-C04-A01,C03-C04,Meat processing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+C03-C05-A01,C03-C05,Bakery production,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+C03-C06-A01,C03-C06,Bottled water production,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+C03-C07-A01,C03-C07,Furniture production,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+C03-C08-A01,C03-C08,Clothing manufacture,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+C03-C09-A01,C03-C09,Steel fabrication,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+D04-C01-A01,D04-C01,Solar panel installation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+D04-C02-A01,D04-C02,Mini-hydro generation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+D04-C03-A01,D04-C03,Diesel power generation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+D04-C04-A01,D04-C04,Electrical power distribution,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+D04-C05-A01,D04-C05,Battery storage installation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+E05-C01-A01,E05-C01,Borehole drilling,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+E05-C02-A01,E05-C02,Water filtration services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+E05-C03-A01,E05-C03,Septic tank cleaning,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+E05-C04-A01,E05-C04,Waste collection,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+E05-C05-A01,E05-C05,Plastic recycling,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+E05-C06-A01,E05-C06,Electronic waste recycling,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+F06-C01-A01,F06-C01,House construction,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+F06-C01-A02,F06-C01,Roofing services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+F06-C02-A01,F06-C02,Commercial building construction,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+F06-C02-A02,F06-C02,Painting and tiling,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+F06-C03-A01,F06-C03,Road construction,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+F06-C03-A02,F06-C03,Land surveying,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+F06-C04-A01,F06-C04,Bridge construction,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+F06-C05-A01,F06-C05,Plumbing installation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+F06-C06-A01,F06-C06,Electrical installation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+G07-C01-A01,G07-C01,Supermarket retailing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+G07-C02-A01,G07-C02,Hardware retailing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+G07-C03-A01,G07-C03,Wholesale food distribution,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+G07-C04-A01,G07-C04,Vehicle parts retailing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+G07-C05-A01,G07-C05,General merchandise importing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+G07-C06-A01,G07-C06,Online marketplace operation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+H08-C01-A01,H08-C01,PMV passenger services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+H08-C01-A02,H08-C01,Coastal shipping,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+H08-C02-A01,H08-C02,Taxi services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+H08-C02-A02,H08-C02,Boat charter,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+H08-C03-A01,H08-C03,Truck freight services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+H08-C04-A01,H08-C04,Courier delivery,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+H08-C05-A01,H08-C05,Freight forwarding,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+H08-C06-A01,H08-C06,Cold storage warehousing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+I09-C01-A01,I09-C01,Hotel operation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+I09-C01-A02,I09-C01,Tour guiding,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+I09-C02-A01,I09-C02,Guesthouse operation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+I09-C02-A02,I09-C02,Eco-tourism operations,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+I09-C03-A01,I09-C03,Restaurant operation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+I09-C04-A01,I09-C04,Mobile catering,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+J10-C01-A01,J10-C01,Mobile application development,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+J10-C01-A02,J10-C01,AI application development,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+J10-C02-A01,J10-C02,Website development,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+J10-C02-A02,J10-C02,Telecommunications installation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+J10-C03-A01,J10-C03,ERP software development,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+J10-C03-A02,J10-C03,Digital marketplace operation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+J10-C04-A01,J10-C04,CRM software development,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+J10-C05-A01,J10-C05,Cybersecurity consulting,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+J10-C06-A01,J10-C06,Penetration testing with authorisation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+J10-C07-A01,J10-C07,Cloud hosting,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+J10-C08-A01,J10-C08,Database management,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+K11-C01-A01,K11-C01,Bookkeeping,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+K11-C02-A01,K11-C02,Tax preparation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+K11-C03-A01,K11-C03,Insurance brokerage,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+K11-C04-A01,K11-C04,Digital payment processing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+K11-C05-A01,K11-C05,Microfinance lending,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+L12-C01-A01,L12-C01,Residential property leasing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+L12-C02-A01,L12-C02,Commercial property management,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+L12-C03-A01,L12-C03,Property development,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+L12-C04-A01,L12-C04,Real estate agency,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+M13-C01-A01,M13-C01,Legal practice,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+M13-C02-A01,M13-C02,Business consultancy,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+M13-C03-A01,M13-C03,Civil engineering consultancy,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+M13-C04-A01,M13-C04,Architectural design,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+M13-C05-A01,M13-C05,Scientific research,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+M13-C06-A01,M13-C06,Environmental impact assessment,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+M13-C07-A01,M13-C07,Market research,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+N14-C01-A01,N14-C01,Recruitment services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+N14-C02-A01,N14-C02,Office administration outsourcing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+N14-C03-A01,N14-C03,Guard services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+N14-C04-A01,N14-C04,Commercial cleaning,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+N14-C05-A01,N14-C05,Call centre services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+N14-C06-A01,N14-C06,IT support outsourcing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+O15-C01-A01,O15-C01,Public administration services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+O15-C02-A01,O15-C02,Government programme administration,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+P16-C01-A01,P16-C01,Primary school operation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+P16-C02-A01,P16-C02,Vocational training,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+P16-C03-A01,P16-C03,ICT training,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+P16-C04-A01,P16-C04,Online tutoring,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+P16-C05-A01,P16-C05,Corporate training,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+Q17-C01-A01,Q17-C01,Medical clinic operation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+Q17-C01-A02,Q17-C01,Disability support,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+Q17-C02-A01,Q17-C02,Dental services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+Q17-C03-A01,Q17-C03,Medical laboratory services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+Q17-C04-A01,Q17-C04,Pharmacy operation,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+Q17-C05-A01,Q17-C05,Ambulance services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+R18-C01-A01,R18-C01,Event management,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+R18-C01-A02,R18-C01,Sports coaching,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+R18-C02-A01,R18-C02,Music production,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+R18-C02-A02,R18-C02,Cultural performance,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+R18-C03-A01,R18-C03,Photography,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+R18-C04-A01,R18-C04,Film production,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+S19-C01-A01,S19-C01,Barber services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+S19-C01-A02,S19-C01,Community association services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+S19-C02-A01,S19-C02,Hairdressing,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+S19-C03-A01,S19-C03,Laundry services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+S19-C04-A01,S19-C04,Appliance repair,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+T20-C01-A01,T20-C01,Domestic household employment,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+T20-C02-A01,T20-C02,Household gardening services,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+U21-C01-A01,U21-C01,International development organisation operations,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.
+U21-C02-A01,U21-C02,Diplomatic mission support,draft_reference,Illustrative activity; validate against official PNGSIC and applicable regulator requirements.

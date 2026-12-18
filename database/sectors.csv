@@ -1,0 +1,22 @@
+﻿sector_code,sector_name,industry_group
+A01,"Agriculture, forestry and fishing",Primary industries
+B02,Mining and quarrying,Primary industries
+C03,Manufacturing,Secondary industries
+D04,"Electricity, gas, steam and air conditioning",Utilities
+E05,"Water supply, sewerage, waste management and remediation",Utilities
+F06,Construction,Secondary industries
+G07,Wholesale and retail trade; repair of motor vehicles,Trade
+H08,Transportation and storage,Services
+I09,Accommodation and food service activities,Services
+J10,Information and communication,Digital and communications
+K11,Financial and insurance activities,Services
+L12,Real estate activities,Services
+M13,"Professional, scientific and technical activities",Services
+N14,Administrative and support service activities,Services
+O15,Public administration and defence; compulsory social security,Public sector
+P16,Education,Services
+Q17,Human health and social work activities,Services
+R18,"Arts, entertainment and recreation",Services
+S19,Other service activities,Services
+T20,Activities of households as employers; household production,Other
+U21,Activities of extraterritorial organisations and bodies,Other

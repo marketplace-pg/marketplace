@@ -1,0 +1,113 @@
+﻿category_id,sector_code,sector_name,industry_group,category_name
+A01-C01,A01,"Agriculture, forestry and fishing",Primary industries,Crop and animal production
+A01-C02,A01,"Agriculture, forestry and fishing",Primary industries,Coffee and cocoa farming
+A01-C03,A01,"Agriculture, forestry and fishing",Primary industries,Oil palm and coconut production
+A01-C04,A01,"Agriculture, forestry and fishing",Primary industries,Livestock and poultry
+A01-C05,A01,"Agriculture, forestry and fishing",Primary industries,Horticulture and vegetables
+A01-C06,A01,"Agriculture, forestry and fishing",Primary industries,Forestry and logging
+A01-C07,A01,"Agriculture, forestry and fishing",Primary industries,Timber processing support
+A01-C08,A01,"Agriculture, forestry and fishing",Primary industries,Fishing and aquaculture
+A01-C09,A01,"Agriculture, forestry and fishing",Primary industries,Agricultural support services
+B02-C01,B02,Mining and quarrying,Primary industries,Mineral exploration
+B02-C02,B02,Mining and quarrying,Primary industries,Gold mining
+B02-C03,B02,Mining and quarrying,Primary industries,Copper and other metal mining
+B02-C04,B02,Mining and quarrying,Primary industries,Quarrying and construction materials
+B02-C05,B02,Mining and quarrying,Primary industries,Oil and gas extraction
+B02-C06,B02,Mining and quarrying,Primary industries,Mining support services
+C03-C01,C03,Manufacturing,Secondary industries,Food and beverage manufacturing
+C03-C02,C03,Manufacturing,Secondary industries,Timber and wood products
+C03-C03,C03,Manufacturing,Secondary industries,Textiles and clothing
+C03-C04,C03,Manufacturing,Secondary industries,Furniture manufacturing
+C03-C05,C03,Manufacturing,Secondary industries,Metal fabrication
+C03-C06,C03,Manufacturing,Secondary industries,Construction materials
+C03-C07,C03,Manufacturing,Secondary industries,Chemical and household products
+C03-C08,C03,Manufacturing,Secondary industries,Packaging and printing
+C03-C09,C03,Manufacturing,Secondary industries,Machinery and equipment
+D04-C01,D04,"Electricity, gas, steam and air conditioning",Utilities,Electricity generation
+D04-C02,D04,"Electricity, gas, steam and air conditioning",Utilities,Electricity transmission and distribution
+D04-C03,D04,"Electricity, gas, steam and air conditioning",Utilities,Solar and renewable energy
+D04-C04,D04,"Electricity, gas, steam and air conditioning",Utilities,Gas supply
+D04-C05,D04,"Electricity, gas, steam and air conditioning",Utilities,Energy engineering and maintenance
+E05-C01,E05,"Water supply, sewerage, waste management and remediation",Utilities,Water collection and supply
+E05-C02,E05,"Water supply, sewerage, waste management and remediation",Utilities,Water treatment
+E05-C03,E05,"Water supply, sewerage, waste management and remediation",Utilities,Sewerage and sanitation
+E05-C04,E05,"Water supply, sewerage, waste management and remediation",Utilities,Waste collection
+E05-C05,E05,"Water supply, sewerage, waste management and remediation",Utilities,Recycling and resource recovery
+E05-C06,E05,"Water supply, sewerage, waste management and remediation",Utilities,Environmental remediation
+F06-C01,F06,Construction,Secondary industries,Residential building construction
+F06-C02,F06,Construction,Secondary industries,Commercial and industrial construction
+F06-C03,F06,Construction,Secondary industries,Civil engineering and roads
+F06-C04,F06,Construction,Secondary industries,Specialised construction trades
+F06-C05,F06,Construction,Secondary industries,Building installation and finishing
+F06-C06,F06,Construction,Secondary industries,Construction project management
+G07-C01,G07,Wholesale and retail trade; repair of motor vehicles,Trade,Wholesale trade
+G07-C02,G07,Wholesale and retail trade; repair of motor vehicles,Trade,Retail trade
+G07-C03,G07,Wholesale and retail trade; repair of motor vehicles,Trade,Import and export
+G07-C04,G07,Wholesale and retail trade; repair of motor vehicles,Trade,Motor vehicle sales and repair
+G07-C05,G07,Wholesale and retail trade; repair of motor vehicles,Trade,Online retail and marketplaces
+G07-C06,G07,Wholesale and retail trade; repair of motor vehicles,Trade,Commercial distribution
+H08-C01,H08,Transportation and storage,Services,Road passenger transport
+H08-C02,H08,Transportation and storage,Services,Road freight and trucking
+H08-C03,H08,Transportation and storage,Services,Air transport and aviation services
+H08-C04,H08,Transportation and storage,Services,Water transport and marine services
+H08-C05,H08,Transportation and storage,Services,Warehousing and storage
+H08-C06,H08,Transportation and storage,Services,Courier and logistics services
+I09-C01,I09,Accommodation and food service activities,Services,Hotels and accommodation
+I09-C02,I09,Accommodation and food service activities,Services,Restaurants and cafes
+I09-C03,I09,Accommodation and food service activities,Services,Catering and food services
+I09-C04,I09,Accommodation and food service activities,Services,Travel agencies and tour operators
+J10-C01,J10,Information and communication,Digital and communications,Software development
+J10-C02,J10,Information and communication,Digital and communications,IT consulting and managed services
+J10-C03,J10,Information and communication,Digital and communications,Cybersecurity services
+J10-C04,J10,Information and communication,Digital and communications,Telecommunications
+J10-C05,J10,Information and communication,Digital and communications,Data hosting and cloud services
+J10-C06,J10,Information and communication,Digital and communications,Digital platforms and e-commerce
+J10-C07,J10,Information and communication,Digital and communications,AI and data services
+J10-C08,J10,Information and communication,Digital and communications,Database and information services
+K11-C01,K11,Financial and insurance activities,Services,Banking and lending
+K11-C02,K11,Financial and insurance activities,Services,Insurance and brokerage
+K11-C03,K11,Financial and insurance activities,Services,Accounting and bookkeeping
+K11-C04,K11,Financial and insurance activities,Services,Payments and financial technology
+K11-C05,K11,Financial and insurance activities,Services,Investment and financial advisory
+L12-C01,L12,Real estate activities,Services,Property development
+L12-C02,L12,Real estate activities,Services,Real estate sales and leasing
+L12-C03,L12,Real estate activities,Services,Property and facilities management
+L12-C04,L12,Real estate activities,Services,Property valuation
+M13-C01,M13,"Professional, scientific and technical activities",Services,Legal and accounting services
+M13-C02,M13,"Professional, scientific and technical activities",Services,Management consultancy
+M13-C03,M13,"Professional, scientific and technical activities",Services,Architecture and engineering
+M13-C04,M13,"Professional, scientific and technical activities",Services,Scientific research and development
+M13-C05,M13,"Professional, scientific and technical activities",Services,Advertising and market research
+M13-C06,M13,"Professional, scientific and technical activities",Services,Environmental consultancy
+M13-C07,M13,"Professional, scientific and technical activities",Services,Design and professional services
+N14-C01,N14,Administrative and support service activities,Services,Office administration and business support
+N14-C02,N14,Administrative and support service activities,Services,Employment and recruitment
+N14-C03,N14,Administrative and support service activities,Services,Security services
+N14-C04,N14,Administrative and support service activities,Services,Cleaning and building maintenance
+N14-C05,N14,Administrative and support service activities,Services,Travel and reservation support
+N14-C06,N14,Administrative and support service activities,Services,Business process outsourcing
+O15-C01,O15,Public administration and defence; compulsory social security,Public sector,Government administration
+O15-C02,O15,Public administration and defence; compulsory social security,Public sector,Regulatory and compliance administration
+O15-C03,O15,Public administration and defence; compulsory social security,Public sector,Public service delivery
+P16-C01,P16,Education,Services,Early childhood and school education
+P16-C02,P16,Education,Services,Technical and vocational education
+P16-C03,P16,Education,Services,Higher education
+P16-C04,P16,Education,Services,Professional training
+P16-C05,P16,Education,Services,Digital and online education
+Q17-C01,Q17,Human health and social work activities,Services,Hospitals and medical clinics
+Q17-C02,Q17,Human health and social work activities,Services,Dental and allied health
+Q17-C03,Q17,Human health and social work activities,Services,Diagnostic and laboratory services
+Q17-C04,Q17,Human health and social work activities,Services,Pharmaceutical and medical supply
+Q17-C05,Q17,Human health and social work activities,Services,Residential care and social support
+R18-C01,R18,"Arts, entertainment and recreation",Services,Creative arts and cultural activities
+R18-C02,R18,"Arts, entertainment and recreation",Services,Sports and recreation
+R18-C03,R18,"Arts, entertainment and recreation",Services,Entertainment and events
+R18-C04,R18,"Arts, entertainment and recreation",Services,Media and content production
+S19-C01,S19,Other service activities,Services,Repair of computers and personal goods
+S19-C02,S19,Other service activities,Services,Personal care services
+S19-C03,S19,Other service activities,Services,Community and membership organisations
+S19-C04,S19,Other service activities,Services,Funeral and other personal services
+T20-C01,T20,Activities of households as employers; household production,Other,Household employment services
+T20-C02,T20,Activities of households as employers; household production,Other,Household production for own use
+U21-C01,U21,Activities of extraterritorial organisations and bodies,Other,International organisations
+U21-C02,U21,Activities of extraterritorial organisations and bodies,Other,Extraterritorial bodies and missions

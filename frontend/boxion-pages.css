@@ -1,0 +1,25 @@
+:root {
+  --boxion-navy: #102b46;
+  --boxion-blue: #1769aa;
+  --boxion-orange: #f1a33b;
+}
+
+.brand .logo,
+.brand img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.brand .mark {
+  background: url("/static/assets/boxion-logo.png") center / contain no-repeat;
+  color: transparent;
+  border-radius: 8px;
+  text-indent: -9999px;
+}
+
+header,
+footer {
+  font-family: "DM Sans", Arial, sans-serif;
+}
